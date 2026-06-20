@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Material You style dark theme -->
+    <color name="brand_primary">#5DA450</color>
+    <color name="brand_primary_dark">#468A37</color>
+    <color name="brand_secondary">#60715B</color>
+    <color name="brand_tertiary">#567D52</color>
+    <color name="brand_error">#CF6679</color>
+
+    <color name="brand_white">#FFFFFF</color>
+    <color name="brand_black">#000000</color>
+
+    <!-- Dark theme - Material Design 3 inspired -->
+    <color name="neutral_50">#121212</color>    <!-- True dark background -->
+    <color name="neutral_100">#1E1E1E</color>   <!-- Surface -->
+    <color name="neutral_200">#282828</color>   <!-- Surface variant -->
+    <color name="neutral_300">#333333</color>   <!-- Card backgrounds -->
+    <color name="neutral_400">#424242</color>   <!-- Borders -->
+    <color name="neutral_500">#757575</color>   <!-- Disabled -->
+    <color name="neutral_600">#9E9E9E</color>   <!-- Secondary text -->
+    <color name="neutral_700">#BDBDBD</color>   <!-- Primary text -->
+    <color name="neutral_800">#E0E0E0</color>   <!-- Primary text lighter -->
+    <color name="neutral_900">#F5F5F5</color>   <!-- Very light text -->
+
+    <color name="success">#81C784</color>
+    <color name="warning">#FFB74D</color>
+    <color name="info">#64B5F6</color>
+
+    <color name="color_primary">@color/brand_primary</color>
+    <color name="color_on_primary">@color/brand_white</color>
+    <color name="color_secondary">@color/brand_secondary</color>
+    <color name="color_on_secondary">@color/brand_white</color>
+
+    <color name="color_background">@color/neutral_50</color>
+    <color name="color_on_background">@color/neutral_900</color>
+
+    <color name="color_surface">@color/neutral_100</color>
+    <color name="color_on_surface">@color/neutral_900</color>
+    <color name="color_surface_variant">@color/neutral_200</color>
+    <color name="color_on_surface_variant">@color/neutral_700</color>
+
+    <color name="color_outline">@color/neutral_300</color>
+    <color name="color_error">@color/brand_error</color>
+    <color name="color_on_error">@color/brand_white</color>
+
+    <color name="color_card_bg">@color/neutral_200</color>
+    <color name="color_disabled">@color/neutral_300</color>
+    <color name="color_disabled_text">@color/neutral_500</color>
+    <color name="color_divider">@color/neutral_300</color>
+    <color name="color_hint">@color/neutral_500</color>
+
+    <color name="color_warning">#FFB74D</color>
+    <color name="color_warning_background">#4A2E1A</color>
+    <color name="color_text_secondary">@color/neutral_600</color>
+
+</resources>

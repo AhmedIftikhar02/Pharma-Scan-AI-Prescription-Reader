@@ -1,0 +1,134 @@
+[
+    {
+        "merged": "com.app.pharma_scan.app-merged_res-4:/layout_fragment_camera.xml.flat",
+        "source": "com.app.pharma_scan.app-main-6:/layout/fragment_camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "com.app.pharma_scan.app-merged_res-4:/drawable_ic_camera.xml.flat",
+        "source": "com.app.pharma_scan.app-main-6:/drawable/ic_camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\drawable_ic_star.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\drawable\\ic_star.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\layout_widget_state_layout.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\layout\\widget_state_layout.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\layout_fragment_scan.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\layout\\fragment_scan.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\drawable_ic_scan.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\drawable\\ic_scan.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\drawable_bg_image_shadow.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\drawable\\bg_image_shadow.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\drawable_bg_button_primary.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\drawable\\bg_button_primary.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\mipmap-anydpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\mipmap-anydpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\navigation_nav_graph.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\navigation\\nav_graph.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\drawable_bg_scan_frame_outline.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\drawable\\bg_scan_frame_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\drawable_bg_shutter_button.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\drawable\\bg_shutter_button.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\drawable_bg_button_outline.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\drawable\\bg_button_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\layout_item_medicine.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\layout\\item_medicine.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\drawable_bg_card_outlined.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\drawable\\bg_card_outlined.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\drawable_bg_badge_warning.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\drawable\\bg_badge_warning.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\drawable_ic_camera_shutter.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\drawable\\ic_camera_shutter.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\layout_fragment_camera.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\layout\\fragment_camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\drawable_bg_shutter_button_inner.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\drawable\\bg_shutter_button_inner.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\drawable_bg_edittext_filled.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\drawable\\bg_edittext_filled.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\drawable_bg_badge_pill.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\drawable\\bg_badge_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\drawable_bg_button_primary_gradient.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\drawable\\bg_button_primary_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\drawable_bg_edittext_outline.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\drawable\\bg_edittext_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-merged_res-4:\\drawable_ic_favorite_border.xml.flat",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\drawable\\ic_favorite_border.xml"
+    }
+]

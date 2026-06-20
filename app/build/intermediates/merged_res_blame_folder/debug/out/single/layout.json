@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-mergeDebugResources-3:\\layout\\fragment_scan.xml",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\layout\\fragment_scan.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-mergeDebugResources-3:\\layout\\item_medicine.xml",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\layout\\item_medicine.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-mergeDebugResources-3:\\layout\\fragment_camera.xml",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\layout\\fragment_camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-mergeDebugResources-3:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.app.pharma_scan.app-mergeDebugResources-3:/layout/fragment_camera.xml",
+        "source": "com.app.pharma_scan.app-main-6:/layout/fragment_camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-mergeDebugResources-3:\\layout\\widget_state_layout.xml",
+        "source": "C:\\Users\\Umer\\.gradle\\daemon\\8.4\\com.app.pharma_scan.app-main-6:\\layout\\widget_state_layout.xml"
+    }
+]

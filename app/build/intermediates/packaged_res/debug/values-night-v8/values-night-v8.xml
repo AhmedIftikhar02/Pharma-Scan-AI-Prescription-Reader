@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="brand_black">#000000</color>
+    <color name="brand_error">#CF6679</color>
+    <color name="brand_primary">#5DA450</color>
+    <color name="brand_primary_dark">#468A37</color>
+    <color name="brand_secondary">#60715B</color>
+    <color name="brand_tertiary">#567D52</color>
+    <color name="brand_white">#FFFFFF</color>
+    <color name="color_background">@color/neutral_50</color>
+    <color name="color_card_bg">@color/neutral_200</color>
+    <color name="color_disabled">@color/neutral_300</color>
+    <color name="color_disabled_text">@color/neutral_500</color>
+    <color name="color_divider">@color/neutral_300</color>
+    <color name="color_error">@color/brand_error</color>
+    <color name="color_hint">@color/neutral_500</color>
+    <color name="color_on_background">@color/neutral_900</color>
+    <color name="color_on_error">@color/brand_white</color>
+    <color name="color_on_primary">@color/brand_white</color>
+    <color name="color_on_secondary">@color/brand_white</color>
+    <color name="color_on_surface">@color/neutral_900</color>
+    <color name="color_on_surface_variant">@color/neutral_700</color>
+    <color name="color_outline">@color/neutral_300</color>
+    <color name="color_primary">@color/brand_primary</color>
+    <color name="color_secondary">@color/brand_secondary</color>
+    <color name="color_surface">@color/neutral_100</color>
+    <color name="color_surface_variant">@color/neutral_200</color>
+    <color name="color_text_secondary">@color/neutral_600</color>
+    <color name="color_warning">#FFB74D</color>
+    <color name="color_warning_background">#4A2E1A</color>
+    <color name="info">#64B5F6</color>
+    <color name="neutral_100">#1E1E1E</color>
+    <color name="neutral_200">#282828</color>
+    <color name="neutral_300">#333333</color>
+    <color name="neutral_400">#424242</color>
+    <color name="neutral_50">#121212</color>
+    <color name="neutral_500">#757575</color>
+    <color name="neutral_600">#9E9E9E</color>
+    <color name="neutral_700">#BDBDBD</color>
+    <color name="neutral_800">#E0E0E0</color>
+    <color name="neutral_900">#F5F5F5</color>
+    <color name="success">#81C784</color>
+    <color name="warning">#FFB74D</color>
+    <style name="Theme.MyBoilerplate" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorOnPrimary">@color/color_on_primary</item>
+        <item name="colorSecondary">@color/color_secondary</item>
+        <item name="colorOnSecondary">@color/color_on_secondary</item>
+
+        <item name="android:colorBackground">@color/color_background</item>
+        <item name="colorOnBackground">@color/color_on_background</item>
+
+        <item name="colorSurface">@color/color_surface</item>
+        <item name="colorOnSurface">@color/color_on_surface</item>
+        <item name="colorSurfaceVariant">@color/color_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/color_on_surface_variant</item>
+
+        <item name="colorOutline">@color/color_outline</item>
+        <item name="colorError">@color/color_error</item>
+        <item name="colorOnError">@color/color_on_error</item>
+
+        <item name="android:statusBarColor">@color/color_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/color_background</item>
+
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:fitsSystemWindows" ns1:targetApi="21">false</item>
+    </style>
+    <style name="Theme.MyBoilerplate.Splash" parent="Theme.MyBoilerplate">
+        <item name="android:windowBackground">@color/color_background</item>
+    </style>
+</resources>
