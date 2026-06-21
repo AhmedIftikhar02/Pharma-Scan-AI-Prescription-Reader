@@ -6,7 +6,7 @@
             <solid android:color="#FFFFFF" />
             <stroke
                 android:width="3dp"
-                android:color="#CCCCCC" />
+                android:color="@color/color_primary" />
         </shape>
     </item>
 </ripple>
